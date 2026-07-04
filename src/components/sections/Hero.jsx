@@ -6,7 +6,7 @@ import Button from "../ui/Button";
 import Badge from "../ui/Badge";
 import Container from "../ui/Container";
 
-import profile from "../../assets/images/profile3.png";
+import profile from "../../assets/images/profile.png";
 
 export default function Hero() {
   return (
