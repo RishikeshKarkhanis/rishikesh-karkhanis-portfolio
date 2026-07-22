@@ -140,11 +140,11 @@ export default function Hero() {
                 </p>
 
                 <h3 className="mt-1 font-semibold text-white">
-                  Pixgram
+                  Acropolis One - Smart Attendance System For Reducing Proxy Attendance
                 </h3>
 
                 <p className="mt-2 text-sm text-zinc-500">
-                  React • Express • MongoDB
+                  React.js • Express.js • MySQL • Node.js • JWT
                 </p>
               </motion.div>
             </div>
