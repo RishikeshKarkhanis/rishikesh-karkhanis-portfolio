@@ -30,7 +30,6 @@ const skills = [
       "MySQL",
       "Mongoose",
       "Firestore"
-      "Supabase",
     ],
   },
 
