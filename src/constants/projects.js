@@ -102,9 +102,9 @@ const projects = [
 
     links: [
       {
-        label: "Repository",
+        label: "GitHub",
         type: "github",
-        url: "https://github.com/RishikeshKarkhanis/minisend",
+        url: "https://github.com/RishikeshKarkhanis/mini-send",
       },
       {
         label: "Live Demo",
