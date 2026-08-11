@@ -13,9 +13,12 @@ const skills = [
   {
     category: "Backend",
     items: [
+      "Spring Boot",
+      "Spring MVC",
+      "Spring Data JPA",
       "Node.js",
       "Express.js",
-      "Flask",
+      "FastAPI",
       "REST APIs",
     ],
   },
@@ -26,15 +29,17 @@ const skills = [
       "MongoDB",
       "MySQL",
       "Mongoose",
+      "Firestore"
+      "Supabase",
     ],
   },
 
   {
     category: "Languages",
     items: [
+      "Java",
       "JavaScript",
       "Python",
-      "Java",
       "C++",
     ],
   },
@@ -55,8 +60,9 @@ const skills = [
     items: [
       "Git",
       "GitHub",
+      "Maven",
       "Postman",
-      "VS Code"
+      "VS Code",
     ],
   },
 ];
