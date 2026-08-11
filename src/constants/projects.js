@@ -13,16 +13,14 @@ const projects = [
     subtitle: "Full Stack Task Management Platform",
 
     description:
-      "A modern MERN stack task management application featuring secure authentication, CRUD operations, dashboard analytics, advanced filtering, reusable React components, and a scalable Express.js backend built with a layered architecture. The project emphasizes clean code organization, responsive UI design, and production-ready backend practices.",
+      "A modern MERN stack task management application featuring secure authentication, CRUD operations, dashboard analytics, advanced filtering, reusable React components, and a scalable SpringBoot backend built with a layered architecture. The project emphasizes clean code organization, responsive UI design, and production-ready backend practices.",
 
     thumbnail: taskzen,
 
     technologies: [
       "React",
-      "Vite",
       "Tailwind CSS",
-      "Node.js",
-      "Express.js",
+      "SpringBoot",
       "MongoDB",
       "Mongoose",
     ],
