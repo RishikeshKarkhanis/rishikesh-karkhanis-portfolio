@@ -29,20 +29,15 @@ const projects = [
 
     links: [
       {
-        label: "Frontend",
+        label: "GitBub",
         type: "github",
-        url: "https://github.com/RishikeshKarkhanis/taskzen-frontend",
-      },
-      {
-        label: "Backend",
-        type: "github",
-        url: "https://github.com/RishikeshKarkhanis/taskzen-backend",
+        url: "https://github.com/RishikeshKarkhanis/TaskZen",
       },
       {
         label: "Live Demo",
         type: "live",
-        url: "https://taskzen-frontend.vercel.app/",
-      },
+        url: "https://task-zen-indol.vercel.app/",
+      }
     ],
 
     featured: true,
@@ -73,15 +68,10 @@ const projects = [
 
     links: [
       {
-        label: "Frontend",
+        label: "GitHub",
         type: "github",
-        url: "https://github.com/RishikeshKarkhanis/pixgram-frontend",
-      },
-      {
-        label: "Backend",
-        type: "github",
-        url: "https://github.com/RishikeshKarkhanis/pixgram-backend",
-      },
+        url: "https://github.com/RishikeshKarkhanis/Pixgram",
+      }
     ],
 
     featured: true,
