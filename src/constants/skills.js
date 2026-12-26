@@ -1,68 +1,32 @@
 const skills = [
   {
-    category: "Frontend",
-    items: [
-      "React",
-      "Tailwind CSS",
-      "HTML",
-      "CSS",
-      "JavaScript",
-    ],
+    category: "Programming Languages",
+    items: ["Java", "Python", "C++", "JavaScript"],
   },
 
   {
-    category: "Backend",
-    items: [
-      "Spring Boot",
-      "Spring MVC",
-      "Spring Data JPA",
-      "Node.js",
-      "Express.js",
-      "FastAPI",
-      "REST APIs",
-    ],
+    category: "Frontend & Mobile",
+    items: ["React", "Next.js", "React Native", "Tailwind CSS", "HTML & CSS"],
   },
 
   {
-    category: "Database",
-    items: [
-      "MongoDB",
-      "MySQL",
-      "Mongoose",
-      "Firestore"
-    ],
+    category: "Backend Development",
+    items: ["Spring Boot", "Spring Data JPA", "Node.js", "Express.js", "FastAPI", "REST APIs"],
   },
 
   {
-    category: "Languages",
-    items: [
-      "Java",
-      "JavaScript",
-      "Python",
-      "C++",
-    ],
+    category: "AI/ML & Generative AI",
+    items: ["Machine Learning", "NumPy", "Pandas", "Scikit-learn", "LangChain", "Local LLMs", "llama.cpp"],
   },
 
   {
-    category: "Authentication & Security",
-    items: [
-      "JWT",
-      "Firebase Auth",
-      "Google OAuth",
-      "bcrypt",
-      "Session Authentication",
-    ],
+    category: "Databases",
+    items: ["PostgreSQL", "MySQL", "MongoDB"],
   },
 
   {
-    category: "Tools",
-    items: [
-      "Git",
-      "GitHub",
-      "Maven",
-      "Postman",
-      "VS Code",
-    ],
+    category: "Cloud & Developer Tools",
+    items: ["AWS EC2", "AWS S3", "AWS RDS & DynamoDB", "Git & GitHub", "Firebase", "Supabase", "Postman"],
   },
 ];
 

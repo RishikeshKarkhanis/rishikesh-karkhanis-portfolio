@@ -1,10 +1,4 @@
-import {
-  GraduationCap,
-  Database,
-  Users,
-  Brain,
-  Cpu,
-} from "lucide-react";
+import { GraduationCap, Code2, Brain, Users } from "lucide-react";
 
 import Container from "../ui/Container";
 import SectionHeading from "../ui/SectionHeading";
@@ -14,56 +8,39 @@ const cards = [
   {
     icon: GraduationCap,
     title: "Education",
-    description:
-      "B.Tech in Computer Science (AI & ML) at Acropolis Institute of Technology & Research, focused on software engineering, backend development, and AI."
+    description: "Pursuing B.Tech in Computer Science (AI & ML) at Acropolis Institute of Technology & Research, with a focus on software engineering, artificial intelligence, and problem-solving.",
   },
 
   {
-    icon: Database,
-    title: "Backend Development",
-    description:
-      "Building scalable REST APIs, authentication systems, database-driven applications, and modular architectures using Node.js, Express, Flask, MongoDB, and MySQL."
+    icon: Code2,
+    title: "Software Development",
+    description: "Building full-stack web and mobile applications, REST APIs, and database-driven systems using Spring Boot, React, Next.js, React Native, and PostgreSQL.",
   },
-
-  {
-  icon: Cpu,
-  title: "AI & Machine Learning",
-  description:
-    "Exploring artificial intelligence and machine learning concepts while integrating intelligent solutions into modern web applications."
-},
 
   {
     icon: Brain,
-    title: "Current Focus",
-    description:
-      "Improving system design skills, backend engineering, authentication workflows, performance optimization, and scalable application development."
-  }
+    title: "AI/ML & Generative AI",
+    description: "Exploring machine learning, deep learning, and Generative AI through hands-on projects involving local LLMs, LangChain, natural language processing, and intelligent automation.",
+  },
+
+  {
+    icon: Users,
+    title: "Technical Leadership",
+    description: "Serving as the Technical Head of AI Nexus Club, leading technical initiatives, organizing hackathons, collaborating with student developers, and building solutions for the college community.",
+  },
 ];
 
 export default function About() {
   return (
-    <section
-      id="about"
-      className="py-32"
-    >
+    <section id="about" className="py-32">
       <Container>
-
-        <SectionHeading
-          subtitle="Get To Know Me"
-          title="About Me"
-        />
+        <SectionHeading subtitle="Get To Know Me" title="About Me" />
 
         <div className="grid gap-6 md:grid-cols-2">
-
           {cards.map((card) => (
-            <AboutCard
-              key={card.title}
-              {...card}
-            />
+            <AboutCard key={card.title} {...card} />
           ))}
-
         </div>
-
       </Container>
     </section>
   );
